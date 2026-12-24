@@ -32,7 +32,6 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 * [Fentanyl Overdose Prediction](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
 * [Salary Determinants Analysis (ANOVA, Regression, Chi-Square)](https://github.com/Jeremywuwuwu/salary_analysis_anova-chisquare-regression)
 * [Drug Overdose Trends Analysis](https://github.com/Jeremywuwuwu/DrugDeathRatesAcrossUS)
-* [Healthcare Dataset Analysis](https://github.com/Jeremywuwuwu/HealthcareAnalysis)
 
 ## Hobbies 
 * 🥊 train muay thai
