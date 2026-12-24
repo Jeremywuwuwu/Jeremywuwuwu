@@ -20,10 +20,8 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 * [NBA Analytics Dashboard](https://github.com/Jeremywuwuwu/nba-analytics-dashboard)
 * [Wine Clustering: GMM vs Hierarchical w/ PCA Analysis](https://github.com/Jeremywuwuwu/wine-clustering-gmm-hierarchical-pca/blob/main/Clustering.ipynb)
 * [Electricity Forecasting: SARIMA vs. Gradient Boosting](https://github.com/Jeremywuwuwu/electricityload_sarima_gradientboosting)
-* [Predicting Sale Price vs Assessed Value: Tree Based Models](https://github.com/Jeremywuwuwu/housing_classification_tree_models)
 * [Income Classification: KNN vs AutoGluon AutoML on Census Data](https://github.com/Jeremywuwuwu/KNN_AutoGluon)
 * [Monte Carlo Flight Delay Simulation](https://github.com/Jeremywuwuwu/flight_delays-monte_carlo_simulation)
-* [Digit Classification: KNN vs. MLP](https://github.com/Jeremywuwuwu/digitclassification_neuralnetwork)
 * [Walmart Sales Time Series Forecasting (ARIMA)](https://github.com/Jeremywuwuwu/Time_Series_Forecast-ARIMA-LR-)
 * [Amazon Product Segmentation (K-Means, R)](https://github.com/Jeremywuwuwu/Clustering-TukeyTest)
 
@@ -31,7 +29,6 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 **2024**
 * [Fentanyl Overdose Prediction](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
 * [Salary Determinants Analysis (ANOVA, Regression, Chi-Square)](https://github.com/Jeremywuwuwu/salary_analysis_anova-chisquare-regression)
-* [Drug Overdose Trends Analysis](https://github.com/Jeremywuwuwu/DrugDeathRatesAcrossUS)
 
 ## Hobbies 
 * 🥊 train muay thai
