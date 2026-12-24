@@ -14,10 +14,10 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 * [AdaptX (Industry Partner Project) — From Drug Combinations to Clinical Regimens](LINK) *(in progress)*
 * [Predicting FDA Food Recall Severity: Structured Fields vs. Recall Text](https://github.com/Jeremywuwuwu/fda-foodrecall-MLclassification) 
 * [ML Model Comparison on UCI CC Dataset Predicting Credit Card Defaults](https://github.com/Jeremywuwuwu/creditcarddefault-MLmodels-rf-svm-naivebayes)
-* [NBA Analytics Dashboard](https://github.com/Jeremywuwuwu/nba-analytics-dashboard)
 
 
 **2025**
+* [NBA Analytics Dashboard](https://github.com/Jeremywuwuwu/nba-analytics-dashboard)
 * [Wine Clustering: GMM vs Hierarchical w/ PCA Analysis](https://github.com/Jeremywuwuwu/wine-clustering-gmm-hierarchical-pca/blob/main/Clustering.ipynb)
 * [Electricity Forecasting: SARIMA vs. Gradient Boosting](https://github.com/Jeremywuwuwu/electricityload_sarima_gradientboosting)
 * [Predicting Sale Price vs Assessed Value: Tree Based Models](https://github.com/Jeremywuwuwu/housing_classification_tree_models)
@@ -29,11 +29,10 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 
 
 **2024**
-* [Fentanyl Overdose Prediction (Python, scikit-learn)](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
-* [Salary Determinants Analysis (ANOVA, Regression, Chi-Square R)](https://github.com/Jeremywuwuwu/salary_analysis_anova-chisquare-regression)
-* [Predicting Campaign Response: Logistic Regression vs Linear SVM](https://github.com/Jeremywuwuwu/SVM_LogisticRegression)
-* [Drug Overdose Trends Analysis (R)](https://github.com/Jeremywuwuwu/DrugDeathRatesAcrossUS)
-* [Healthcare Dataset Analysis (R)](https://github.com/Jeremywuwuwu/HealthcareAnalysis)
+* [Fentanyl Overdose Prediction](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
+* [Salary Determinants Analysis (ANOVA, Regression, Chi-Square)](https://github.com/Jeremywuwuwu/salary_analysis_anova-chisquare-regression)
+* [Drug Overdose Trends Analysis](https://github.com/Jeremywuwuwu/DrugDeathRatesAcrossUS)
+* [Healthcare Dataset Analysis](https://github.com/Jeremywuwuwu/HealthcareAnalysis)
 
 ## Hobbies 
 * 🥊 train muay thai
