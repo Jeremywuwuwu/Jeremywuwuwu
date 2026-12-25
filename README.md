@@ -10,24 +10,22 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 
 ## Projects 🏆
 
-**2026**
-* [AdaptX (Industry Partner Project) — From Drug Combinations to Clinical Regimens](LINK) *(in progress)*
-* [Predicting FDA Food Recall Severity: Structured Fields vs. Recall Text](https://github.com/Jeremywuwuwu/fda-foodrecall-MLclassification) 
-* [ML Model Comparison on UCI CC Dataset Predicting Credit Card Defaults](https://github.com/Jeremywuwuwu/creditcarddefault-MLmodels-rf-svm-naivebayes)
+**Machine Learning**
+* AdaptX (Industry Partner Project): From Drug Combinations to Clinical Regimens *(in progress)*
+* [Predicting FDA Food Recall Severity: Structured Fields vs. Recall Text](https://github.com/Jeremywuwuwu/fda-food-recall-severity)
+* [ML Model Comparison on UCI CC Dataset Predicting Credit Card Defaults](https://github.com/Jeremywuwuwu/creditcarddefault-MLmodels)
+* [Fentanyl Overdose Prediction (Random Forest)](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
+* [Income Classification: KNN vs AutoGluon AutoML](https://github.com/Jeremywuwuwu/KNN_AutoGluon)
+* [Wine Clustering: GMM vs Hierarchical w/ PCA](https://github.com/Jeremywuwuwu/wine-clustering-gmm-hierarchical-pca)
 
-
-**2025**
-* [NBA Analytics Dashboard](https://github.com/Jeremywuwuwu/nba-analytics-dashboard)
-* [Wine Clustering: GMM vs Hierarchical w/ PCA Analysis](https://github.com/Jeremywuwuwu/wine-clustering-gmm-hierarchical-pca/blob/main/Clustering.ipynb)
-* [Electricity Forecasting: SARIMA vs. Gradient Boosting](https://github.com/Jeremywuwuwu/electricityload_sarima_gradientboosting)
-* [Income Classification: KNN vs AutoGluon AutoML on Census Data](https://github.com/Jeremywuwuwu/KNN_AutoGluon)
+**Forecasting & Simulation**
+* [Electricity Forecasting: SARIMA vs Gradient Boosting](https://github.com/Jeremywuwuwu/electricityload_sarima_gradientboosting)
+* [Walmart Sales Forecasting (ARIMA, R)](https://github.com/Jeremywuwuwu/Time_Series_Forecast-ARIMA-LR-)
 * [Monte Carlo Flight Delay Simulation](https://github.com/Jeremywuwuwu/flight_delays-monte_carlo_simulation)
-* [Walmart Sales Time Series Forecasting (ARIMA)](https://github.com/Jeremywuwuwu/Time_Series_Forecast-ARIMA-LR-)
 
-
-**2024**
-* [Fentanyl Overdose Prediction](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
-* [Salary Determinants Analysis (ANOVA, Regression, Chi-Square)](https://github.com/Jeremywuwuwu/salary_analysis_anova-chisquare-regression)
+**Statistics & Dashboards**
+* [Salary Determinants (ANOVA, Regression, Chi-Square)](https://github.com/Jeremywuwuwu/salary_analysis_anova-chisquare-regression)
+* [NBA Analytics Dashboard](https://github.com/Jeremywuwuwu/nba-analytics-dashboard)
 
 ## Hobbies 
 * 🥊 train muay thai
