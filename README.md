@@ -11,12 +11,12 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 ## Projects 🏆
 
 **Machine Learning**
-* AdaptX (Industry Partner Project): From Drug Combinations to Clinical Regimens *(in progress)*
-* [Predicting FDA Food Recall Severity: Structured Fields vs. Recall Text](https://github.com/Jeremywuwuwu/fda-food-recall-severity)
-* [ML Model Comparison on UCI CC Dataset Predicting Credit Card Defaults](https://github.com/Jeremywuwuwu/creditcarddefault-MLmodels)
-* [Fentanyl Overdose Prediction (Random Forest)](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
-* [Income Classification: KNN vs AutoGluon AutoML](https://github.com/Jeremywuwuwu/KNN_AutoGluon)
+* [AdaptX (Industry Partner Project) — From Drug Combinations to Clinical Regimens](LINK) *(in progress)*
+* [Predicting FDA Food Recall Severity: Structured Fields vs. Recall Text](https://github.com/Jeremywuwuwu/fda-foodrecall-MLclassification) 
+* [ML Model Comparison on UCI CC Dataset Predicting Credit Card Defaults](https://github.com/Jeremywuwuwu/creditcarddefault-MLmodels-rf-svm-naivebayes)
 * [Wine Clustering: GMM vs Hierarchical w/ PCA](https://github.com/Jeremywuwuwu/wine-clustering-gmm-hierarchical-pca)
+* [Income Classification: KNN vs AutoGluon AutoML](https://github.com/Jeremywuwuwu/KNN_AutoGluon)
+* [Fentanyl Overdose Prediction (Random Forest)](https://github.com/Jeremywuwuwu/DrugOverdoseInConnecticut)
 
 **Forecasting & Simulation**
 * [Electricity Forecasting: SARIMA vs Gradient Boosting](https://github.com/Jeremywuwuwu/electricityload_sarima_gradientboosting)
@@ -33,6 +33,7 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 * 🌅 scenic walks
 * 🏋️ gym
 * 🍜 try new food/restaurants
+
 
 <!--
 **Jeremywuwuwu/Jeremywuwuwu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
