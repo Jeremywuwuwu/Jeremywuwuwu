@@ -23,7 +23,6 @@ I work across the full analysis pipeline: cleaning, exploring, and engineering f
 * [Income Classification: KNN vs AutoGluon AutoML on Census Data](https://github.com/Jeremywuwuwu/KNN_AutoGluon)
 * [Monte Carlo Flight Delay Simulation](https://github.com/Jeremywuwuwu/flight_delays-monte_carlo_simulation)
 * [Walmart Sales Time Series Forecasting (ARIMA)](https://github.com/Jeremywuwuwu/Time_Series_Forecast-ARIMA-LR-)
-* [Amazon Product Segmentation (K-Means, R)](https://github.com/Jeremywuwuwu/Clustering-TukeyTest)
 
 
 **2024**
